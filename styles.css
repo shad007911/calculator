@@ -1,0 +1,16 @@
+body {
+    margin-top:60px;
+    padding: auto;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    font-size: 100px;
+    color: purple;
+    background-color: aqua;
+}
+span {
+    border-bottom:2px solid black;
+    padding-bottom:2px;
+    margin-right:15px;
+    font-weight:bold;
+    font-size:20px;
+}
